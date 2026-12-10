@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* El lienzo 16:9 se achica en pantallas horizontales para que siempre se vean los controles de abajo */
+.editor-box { width: 100%; }
+@media (min-width: 1024px) {
+  .editor-box { width: min(100%, calc(max(200px, 100vh - 480px) * 16 / 9)); margin-inline: auto; }
+}
